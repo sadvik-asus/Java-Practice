@@ -1,18 +1,4 @@
-// ==========================================
-// TASK 1 & TASK 2: Structure & Annotations
-// ==========================================
 
-/**
- * [Documentation Section]
- * Program Name: ComprehensiveJavaBasics
- * Description: Demonstrates Java file structure, primitive datatypes,
- * constants, identifier rules, and built-in library classes.
- */
-
-// [Package Section]
-package LMS_Tasks;
-
-// [Import Section]
 import java.time.LocalDate;
 import java.util.Scanner;
 
