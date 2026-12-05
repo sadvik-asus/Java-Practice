@@ -1,23 +1,30 @@
-class A{
-    protected void doTask1(){
+// inheritanche ..hierarchial inheritance
+
+class A {
+    protected void doTask1() {
         System.out.println("A : Logic 1 is executed");
+        System.out.println(" ");
     }
 }
-class B extends A{
-    protected void doTask2(){
+
+class B extends A {
+    protected void doTask2() {
         System.out.println("B : Logic 2 is executed");
     }
 }
-class C extends A{
-    protected void doTask3(){
+
+class C extends A {
+    protected void doTask3() {
         System.out.println("C : Logic 3 is executed");
     }
 }
-class D extends A{
-    protected void doTask4(){
+
+class D extends A {
+    protected void doTask4() {
         System.out.println("D : Logic 4 is executed");
     }
 }
+
 public class HierarchialTest {
     public static void main(String[] args) {
         A obj1 = new A();
