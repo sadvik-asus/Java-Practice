@@ -1,0 +1,20 @@
+form {
+  align-items: center;
+}
+table {
+  background-color: rgb(236, 203, 234);
+}
+label {
+  color: gray;
+}
+input {
+  color: red;
+  background-color: beige;
+}
+*{
+    border: 5px;
+    padding: 5px;
+}
+body{
+    background-color: antiquewhite;
+}

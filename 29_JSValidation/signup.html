@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <script src="signup.js"> </script>
+
+</head>
+<body>
+    <form action="myBackend/API1" onsubmit="return isFormHasValidData()" onreset="return eraseData()">
+        <h1 align="center">Sign up form</h1>
+        <table align="center">
+
+            <tr>
+                <td> <label>First Name : </label> </td>
+                <td> <input type="text" id="firstName"> </td>
+            </tr>
+
+            <tr>
+                <td> <label>Last Name : </label> </td>
+                <td> <input type="text" id="lastName"> </td>
+            </tr>
+
+            <tr>
+                <td> <label for="email" type="email">Email : </label> </td>
+                <td> <input type="email" id="email"> </td>
+            </tr>
+
+            <tr>
+                <td> <label for="Date of Birth" type="date">Date of Birth : </label> </td>
+                <td> <input type="date" id="dateOfBirth"> </td>
+            </tr>
+
+            <tr>
+                <td> <label for="mobile number">Mobile number : </label> </td>
+                <td> <input type="tel" id="mobileNumber"> </td>
+            </tr>
+            
+            <tr>
+                <td> <input type="submit" name="submit" id="submit"> </td>
+                <td> <input type="reset" name="reset" id="reset"> </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
