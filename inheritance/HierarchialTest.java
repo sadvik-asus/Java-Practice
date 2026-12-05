@@ -3,7 +3,6 @@
 class A {
     protected void doTask1() {
         System.out.println("A : Logic 1 is executed");
-        System.out.println(" ");
     }
 }
 
